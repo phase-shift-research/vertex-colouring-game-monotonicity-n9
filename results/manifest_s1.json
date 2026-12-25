@@ -1,0 +1,27 @@
+{
+  "spec_id": "RESEARCH-MATH10206-S1-v1",
+  "python_version": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "commands": [
+    "python -X utf8 -B unsolved-science/work/math10206/search_n9.py",
+    "python -X utf8 -B unsolved-science/work/math10206/search_structured.py 1800"
+  ],
+  "search_scope": {
+    "exhaustive_n_le_9": "All non-isomorphic simple graphs (connected + disconnected) for n=1..9 (OEIS A000088 exact total: 288,266; n=9: 274,668); exact col_g pre-filter max(2, chi(G)) <= k <= min(col_g(G)-2, max_deg(G)-1)",
+    "structured_n_10_to_12": "8-core randomized hill-climbing (seed=20261201, budget=1800s) over Hollom H1 perturbations, perturbed complete multipartite graphs, and critical-density Erdos-Renyi graphs maximizing col_g(G) - chi(G) >= 2 (k <= 4 for n=10, k <= 3 for n=11..12)"
+  },
+  "stop_reason": "COMPLETED_EXHAUSTIVE_N9_AND_30MIN_STRUCTURED_N10_12_ZERO_COUNTEREXAMPLES",
+  "scripts_sha256": {
+    "verify_counterexample.py": "ded1063fbd4ccfeacc69549b98c491327963cab8ce4574d240399a209cbf2023",
+    "search_n9.py": "13f50b7f28d930f47679dae10ab79eaa2bda06793aea92955afeed272e863c96",
+    "search_structured.py": "6217491cea8b83255fa44a0d63e0a0946a5f7208107bf9ff95987aafa51a7f90"
+  },
+  "inputs_sha256": {
+    "hollom_2308.03528.html": "5465a65741c48d761c7b7da6349aabd79b3d7c1766366cf1163b537ecd7fd527",
+    "hollom_2308.03528_abs.html": "f2e8b243a2a500e04776c4edfe892fcef570d8b900e21c346e950c1906f60628"
+  },
+  "outputs_sha256": {
+    "results_n9.json": "293978687627d7d67b75b0e1dd8eccbaa0b567faaa61b9284f2a760ba458d18f",
+    "results_structured.json": "229fc9533eb869717b2586b46af42730458398474ed38a7c36c3b244a08da7d7"
+  }
+}

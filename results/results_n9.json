@@ -1,0 +1,30 @@
+{
+  "n": 9,
+  "workers": 8,
+  "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "repro_n8": {
+    "pairs": 3495,
+    "calls": 3861,
+    "ce": 0,
+    "seconds": 11.452
+  },
+  "gen_n9_seconds": 89.4235,
+  "verify_n9_seconds": 1155.3403,
+  "total_graphs": 274668,
+  "max_col_g": 9,
+  "col_g_ge4": 272650,
+  "filtered_pairs": 140941,
+  "pair_by_k": {
+    "2": 674,
+    "3": 54536,
+    "4": 74692,
+    "5": 10742,
+    "6": 290,
+    "7": 7
+  },
+  "game_calls": 164084,
+  "counterexamples": [],
+  "independent_verified": [],
+  "total_elapsed_seconds": 1261.4621
+}

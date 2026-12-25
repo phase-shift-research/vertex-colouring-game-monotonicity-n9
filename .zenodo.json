@@ -1,0 +1,26 @@
+{
+  "title": "Exhaustive Verification of Vertex Colouring Game Monotonicity for Graphs on up to 9 Vertices",
+  "description": "Exhaustive computational verification of vertex colouring game monotonicity (standard unordered, Maker-first game without passes) for all 288,266 non-isomorphic simple graphs with 1-9 vertices, including disconnected graphs. Counterexamples found: 0. Includes a supplementary non-exhaustive heuristic search on 10-12 vertices (0 counterexamples found), portable reproduction code, SHA-256 provenance manifests, and literature notes. No claim of priority or of the current unresolved status of the general conjecture is made. Contact: https://x.com/ks_iq404",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Sato, Kenji",
+      "affiliation": "phase-shift-research (independent)"
+    }
+  ],
+  "keywords": [
+    "graph theory",
+    "vertex colouring game",
+    "game chromatic number",
+    "monotonicity",
+    "exhaustive computation"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/phase-shift-research/vertex-colouring-game-monotonicity-n9",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
